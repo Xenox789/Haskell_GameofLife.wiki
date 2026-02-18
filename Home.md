@@ -7,4 +7,4 @@ Gugolya Zoltán: Kedves, kopasz, törpe. Az adatbázisok eltüntetésének meste
 
 Juhász Botond Endre (Andrew/Bandi): A szőke herceg fehér vektoron. Az aki jobban ismeri az encoded url-eket, mint az egyetemi követelményeket. Az akciók nagymestere, a konyhás néni plátói szerelme, maga a halálból visszatért Zámbó Jimmy.
 
- 
+ Hajajaj
